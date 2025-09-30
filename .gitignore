@@ -463,6 +463,7 @@ appsettings.Development.json
 appsettings.Local.json
 appsettings.Production.json
 appsettings.Staging.json
+appsettings.json
 secrets.json
 *.secrets.json
 
@@ -577,4 +578,5 @@ docker-compose.override.yml
 docker-compose.local.yml
 
 # AI Toolkit for VS Code
-.aitk/
+.aitk/appsettings.json
+**/appsettings.json
